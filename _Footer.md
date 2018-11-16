@@ -1,0 +1,1 @@
+![ioo](https://pp.userapi.com/c852124/v852124818/456c2/WQMiMeJM_0w.jpg)
